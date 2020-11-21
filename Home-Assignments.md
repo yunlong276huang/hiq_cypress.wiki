@@ -28,7 +28,7 @@ Goal: Read from Terminal debugging info on what is going on and find out the cal
 
 ## Level#3: Find out why there is a special code handling footer top list
 Code being referred is down below.
-`
+__
 		for (i = 0; i < items; i++) {
 			if (i == 0) {
 				cy.get('.footer-list > li')
@@ -44,4 +44,4 @@ Code being referred is down below.
 				    .should('contain.text', Cypress.env('footer-list-item-' + i))
 			}	
 		}
-`
+__
