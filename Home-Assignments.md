@@ -7,8 +7,9 @@
 * Run all specs in one go
 Goal: To be able to run all specs as done in demo
 
+***
 
-## Level#1: Use CLI(command line) with parameter to run existing specs
+## Level#1: Use CLI(command line) passing parameters to run existing specs
 Note: Terminal(MAC or Linux) or Power Shell(Windows) is where to enter CLI.
 Below are a few examples to try out:
 * Run all specs on electron headless
@@ -20,12 +21,14 @@ Goal: Get familiar with command line and parameters supported by default by cypr
 
 **[Hints](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)**
 
+***
 
 ## Level#2: Find out why initial loading of landing page is slow
 The initial loading time of landing page took nearly 30s. It is due to multiple reasons. One of the cause is due to a js detect. Find out what it is.
 
 Goal: Read from Terminal debugging info on what is going on and find out the call taking extra long time to get response.
 
+***
 
 ## Level#3: Why is there a special code handling on footer top level list?
 Code being referred is as below.
@@ -48,6 +51,7 @@ Code being referred is as below.
 ```
 Goal: Find out a potential styling issue which might be a feedback.
 
+***
 
 ## Level#4: Why is there a special code handling on footer social media links?
 Code bing referred is as below
@@ -66,10 +70,11 @@ Code bing referred is as below
 			}
 		}
 ```
-Goal: Find out two inconsistencies on url links.
+Goal: Find out two inconsistencies on URL links.
 
-**Hints: One is not necessarily giving the full url. The other might be due to opening a new tab intentionally.**
+**Hints: One is not necessarily giving the full URL. The other might be due to opening a new tab intentionally.**
 
+***
 
 ## Level#5: Write your first cypress test spec
 Create all the necessary tests you think that fit for assessing page https://www.hiq.se/kontakta-oss/
@@ -80,21 +85,74 @@ Think about:
 
 Goal: Write a test spec that is similar to landing page and cover all the interactive DOM elements in the page
 
+***
 
 ## Level#6: Try real time reload feature in cypress
 When developing level#5 spec, there is possibility that some tests are failing to due to, for example, element not found or something similar, once you have fixed it. Simply save it would trigger test run in open mode if the same spec was running before and is open up still.
 
 Goal: Get familiar with this killer feature so as to save time on test case development 
 
+***
 
 ## Level#7: Learn to only run one or a few tests in one spec and trigger test run
 Goal: Getting to know how to do it so as to save time on fixing the failing test(s) in one spec.
 
+***
 
 ## Level#8: Learn to skip one or a few tests in one spec and trigger test run
 Goal: Getting to know how to do it so as to help with debugging if a test happening first causes failure to the following test in the same spec.
 
+***
 
 ## Level#9: Learn to debug where a test fails
-Hints: It is no different than inspecting a DOM element in a web browser. In this case, you are inspecting a cypress command on the command log.
+**Hints: It is no different than inspecting a DOM element in a web browser. In this case, you are inspecting a cypress command on the command log.**
+
 Goal: Getting to know how to debug failed test step is the first step to either fix it or to tell a feedback to production code.
+
+***
+
+## Level#10: Build your first custom command
+For the below pdf file at HiQ webpage, create a test spec to download it to folder cypress/pdf-downloads.
+[HiQ Årsredovisning 2019](https://www.hiq.se/globalassets/02.-news/se/2020/hiq_ar19_webb.pdf)
+
+**Hints:**
+* Do you need an extra js package to do that? if so, how to import it?
+* In what way can you use this new package? (Create your own command)
+* Create a new test spec and try out this new custom command for download a pdf from an URL.
+
+Goal: Get familiar with building your own custom command whenever felt necessary
+
+***
+
+## Level#11: Configure test retries
+Goal: Learn where you can specify test retries for to run test again when it fails.
+
+***
+
+## Level#12: Add test context at the end of a test case
+Background: Context info in term of test environment URL, brand, build version, test steps and etc is meant to be provided per test run. Let us do it in scripts inside cypress!
+
+**Hints:**
+* [Test structure](https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests.html#Test-Structure)
+* [Cypress Events](https://docs.cypress.io/api/events/catalog-of-events.html#Cypress-Events)
+
+Goal: Context info added at the end of a test case in the final html test report
+
+***
+
+## Level#13: Take a screenshot where a test step fails
+**Hints: It is a specific context to be added only when test is in state failed**
+
+Goal: Screenshot is taken when a test step is failing. It is part of final html test report
+
+***
+
+## Level#11: Build your own CI env command
+In package.json file, there is a **scripts** section where you can build your own CI env command.
+
+Tasks to include in this command:
+* Remove all reports and screenshots from previous test run
+* Start test run in chrome headless mode
+* Generate a html report in a folder under the project root directory
+
+Goal: Get familiar with wrapping commands into a simple one for the CI environment. 
