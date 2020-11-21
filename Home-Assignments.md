@@ -28,18 +28,20 @@ Goal: Read from Terminal debugging info on what is going on and find out the cal
 
 ## Level#3: Find out why there is a special code handling footer top list
 Code being referred is down below.
-`		for (i = 0; i < items; i++) {`
-			`if (i == 0) {`
-				`cy.get('.footer-list > li')`
-				    `.eq(i)`
-				    `.find('ul > li:eq(0) > h5')`
-				    `.should("be.visible")`
-					`.should('contain.text', Cypress.env('footer-list-item-' + i))`
-			`} else {`
-				`cy.get('.footer-list > li')`
-				    `.eq(i)`
-				    `.find('h5')`
-				    `.should("be.visible")`
-				    `.should('contain.text', Cypress.env('footer-list-item-' + i))`
-			`}	`
-		`}`	
+`
+		for (i = 0; i < items; i++) {
+			if (i == 0) {
+				cy.get('.footer-list > li')
+				    .eq(i)
+				    .find('ul > li:eq(0) > h5')
+				    .should("be.visible")
+					.should('contain.text', Cypress.env('footer-list-item-' + i))
+			} else {
+				cy.get('.footer-list > li')
+				    .eq(i)
+				    .find('h5')
+				    .should("be.visible")
+				    .should('contain.text', Cypress.env('footer-list-item-' + i))
+			}	
+		}
+`
