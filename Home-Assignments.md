@@ -138,8 +138,8 @@ Goal: Learn where you can specify test retries for to run test again when it fai
 Background: Context info in term of test environment URL, brand, build version, test steps and etc is meant to be provided per test run. Let us do it in scripts inside cypress!
 
 **Hints:**
-* [Test structure](https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests.html#Test-Structure)
-* [Cypress Events](https://docs.cypress.io/api/events/catalog-of-events.html#Cypress-Events)
+* **[Test structure](https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests.html#Test-Structure)**
+* **[Cypress Events](https://docs.cypress.io/api/events/catalog-of-events.html#Cypress-Events)**
 
 Goal: Context info is added at the end of a test case in the final html test report
 
@@ -147,19 +147,19 @@ Goal: Context info is added at the end of a test case in the final html test rep
 
 ## Level#13: Take a screenshot where a test step fails
 **Hints:** 
-**It can be seen as a specific context to be added only when test is in state failed.**
-**[Screenshots](https://docs.cypress.io/guides/guides/test-retries.html#Screenshots)**
+* **It can be seen as a specific context to be added only when test is in state failed.**
+* **[Screenshots](https://docs.cypress.io/guides/guides/test-retries.html#Screenshots)**
 
 Goal: Screenshot is taken when a test step is failing. It is included in the final html test report
 
 ***
 
 ## Level#14: Build your own CI env command for the whole project
-In package.json file, there is a **scripts** section where you can build your own CI env command.
+In package.json file, there is a **scripts** section where you can build commands for complex tasks.
 
-Tasks to include in this command:
+In this level, we want to build one command to accomplish tasks below:
 * Remove all reports and screenshots from previous test run
 * Start test run of all specs in chrome headless mode
 * Generate a html report in a folder under the project root directory
 
-Goal: Get familiar with wrapping commands into a simple one for to prepare CI environments. 
+Goal: Get familiar with wrapping commands into a simple one for to prepare the CI environments. 
