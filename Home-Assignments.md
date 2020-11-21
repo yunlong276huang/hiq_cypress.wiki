@@ -3,9 +3,9 @@
 
 ## Level#0: Run existing specs in open mode
 * Follow file README.md in [the repo](https://github.com/yunlong276huang/hiq_cypress.git) to setup this project
-* Bring up cypress open mode
+* Bring up cypress in open mode
 * Run all specs in one go
-Goal: To be able to run all specs as done in demo
+Goal: To be able to run all specs as did in demo
 
 ***
 
@@ -17,9 +17,9 @@ Below are a few examples to try out:
 * Run all specs on chrome headless
 * Run only one spec on chrome headless
 
-Goal: Get familiar with command line and parameters supported by default by cypress.
+Goal: Get familiar with usage of command line passing parameters supported by default by cypress.
 
-**[Hints](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)**
+**[How to run commands](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)**
 
 ***
 
@@ -77,54 +77,59 @@ Goal: Find out two inconsistencies on URL links.
 ***
 
 ## Level#5: Write your first cypress test spec
-Create all the necessary tests you think that fit for assessing page https://www.hiq.se/kontakta-oss/
+Create all the necessary tests you think that fit for testing page https://www.hiq.se/kontakta-oss/
 Think about:
 * Where would you get started? 
 * Any test preparation or teardown?
-* What assertions to do in order to cover end-to-end features of this page?
+* What assertions to do in order to cover most crucial end-to-end features of this page?
 
-Goal: Write a test spec that is similar to landing page and cover all the interactive DOM elements in the page
+Goal: Write a test spec that is similar to landing page and cover all the interactive DOM elements in the page.
 
 ***
 
 ## Level#6: Try real time reload feature in cypress
-When developing level#5 spec, there is possibility that some tests are failing to due to, for example, element not found or something similar, once you have fixed it. Simply save it would trigger test run in open mode if the same spec was running before and is open up still.
+**Hints: When developing level#5 spec, there is a possibility that some tests are failing to due to, for example, element not found or something similar. Once you make a fixed and want to test out the fix, simply saving the script would trigger test run in open mode once again if the same spec was running before and is still open up.**
 
-Goal: Get familiar with this killer feature so as to save time on test case development 
+Goal: Get familiar with this killer feature so as to save time on test case development.
 
 ***
 
 ## Level#7: Learn to only run one or a few tests in one spec and trigger test run
-Goal: Getting to know how to do it so as to save time on fixing the failing test(s) in one spec.
+Goal: Get to know it so as to save time on fixing only the failing test(s) in one spec.
 
 ***
 
 ## Level#8: Learn to skip one or a few tests in one spec and trigger test run
-Goal: Getting to know how to do it so as to help with debugging if a test happening first causes failure to the following test in the same spec.
+Goal: Get to know it so as to help with debugging in case a test running first causes the next one to fail test in the same spec.
 
 ***
 
 ## Level#9: Learn to debug where a test fails
 **Hints: It is no different than inspecting a DOM element in a web browser. In this case, you are inspecting a cypress command on the command log.**
 
-Goal: Getting to know how to debug failed test step is the first step to either fix it or to tell a feedback to production code.
+Goal: Get to know how to debug failed test step is the first step to either fix it or to tell a feedback in production code.
 
 ***
 
-## Level#10: Build your first custom command
-For the below pdf file at HiQ webpage, create a test spec to download it to folder cypress/pdf-downloads.
+## Level#10: Create your first custom command
+For the below pdf file at HiQ webpage, create a test spec to download it to a folder name cypress/pdf-downloads under project root directory.
 [HiQ Årsredovisning 2019](https://www.hiq.se/globalassets/02.-news/se/2020/hiq_ar19_webb.pdf)
 
 **Hints:**
-* Do you need an extra js package to do that? if so, how to import it?
+* Do you need an extra js package to accomplish it? if so, how to import it?
 * In what way can you use this new package? (Create your own command)
-* Create a new test spec and try out this new custom command for download a pdf from an URL.
+* Create a new test spec and try out this new custom command for to download a pdf from an URL.
 
-Goal: Get familiar with building your own custom command whenever felt necessary
+Goal: 
+* Get familiar with building your own custom command whenever felt necessary.
+* Increase code reusability by creating custom commands
 
 ***
 
 ## Level#11: Configure test retries
+
+**Hint: Test retries is a built-in functionality therefore can be configured.**
+
 Goal: Learn where you can specify test retries for to run test again when it fails.
 
 ***
@@ -136,14 +141,16 @@ Background: Context info in term of test environment URL, brand, build version, 
 * [Test structure](https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests.html#Test-Structure)
 * [Cypress Events](https://docs.cypress.io/api/events/catalog-of-events.html#Cypress-Events)
 
-Goal: Context info added at the end of a test case in the final html test report
+Goal: Context info is added at the end of a test case in the final html test report
 
 ***
 
 ## Level#13: Take a screenshot where a test step fails
-**Hints: It is a specific context to be added only when test is in state failed**
+**Hints:** 
+**It can be seen as a specific context to be added only when test is in state failed.**
+**[Screenshots](https://docs.cypress.io/guides/guides/test-retries.html#Screenshots)**
 
-Goal: Screenshot is taken when a test step is failing. It is part of final html test report
+Goal: Screenshot is taken when a test step is failing. It is included in the final html test report
 
 ***
 
@@ -152,7 +159,7 @@ In package.json file, there is a **scripts** section where you can build your ow
 
 Tasks to include in this command:
 * Remove all reports and screenshots from previous test run
-* Start test run in chrome headless mode
+* Start test run of all specs in chrome headless mode
 * Generate a html report in a folder under the project root directory
 
-Goal: Get familiar with wrapping commands into a simple one for the CI environment. 
+Goal: Get familiar with wrapping commands into a simple one for to prepare CI environments. 
