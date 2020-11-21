@@ -1,4 +1,4 @@
-# Welcome to Home Assignments and game on!
+# Welcome and game on!
 
 
 ## Level#0: Run existing specs in open mode
