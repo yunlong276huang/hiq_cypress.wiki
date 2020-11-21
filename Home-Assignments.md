@@ -8,7 +8,7 @@
 Goal: To be able to run all specs as done in demo
 
 
-## Level#: Use CLI(command line) with parameter to run existing specs
+## Level#1: Use CLI(command line) with parameter to run existing specs
 Note: Terminal(MAC or Linux) or Power Shell(Windows) is where to enter CLI.
 Below are a few examples to try out
 - Run all specs on electron headless
@@ -17,4 +17,5 @@ Below are a few examples to try out
 - Run only one spec on chrome headless
 
 Goal: Get familiar with command line and parameters supported by default by cypress.
+
 **[Hints](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)**
