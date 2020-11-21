@@ -66,16 +66,35 @@ Code bing referred is as below
 			}
 		}
 ```
-Goal: Find out inconsistency on url link behavior.
+Goal: Find out two inconsistencies on url links.
 
 **Hints: One is not necessarily giving the full url. The other might be due to opening a new tab intentionally.**
 
 
 ## Level#5: Write your first cypress test spec
-Create a new test spec named 03_contact_us.spec.js and create all the necessary tests you think that fit for assessing page https://www.hiq.se/kontakta-oss/
+Create all the necessary tests you think that fit for assessing page https://www.hiq.se/kontakta-oss/
 Think about:
 * Where would you get started? 
 * Any test preparation or teardown?
-* What assertion to cover most of end-to-end features of this page?
+* What assertions to do in order to cover end-to-end features of this page?
 
-Goal: Wirte a test spec that is similar to landing page to cover all the interactive DOM elements
+Goal: Write a test spec that is similar to landing page and cover all the interactive DOM elements in the page
+
+
+## Level#6: Try real time reload feature in cypress
+When developing level#5 spec, there is possibility that some tests are failing to due to, for example, element not found or something similar, once you have fixed it. Simply save it would trigger test run in open mode if the same spec was running before and is open up still.
+
+Goal: Get familiar with this killer feature so as to save time on test case development 
+
+
+## Level#7: Learn to only run one or a few tests in one spec and trigger test run
+Goal: Getting to know how to do it so as to save time on fixing the failing test(s) in one spec.
+
+
+## Level#8: Learn to skip one or a few tests in one spec and trigger test run
+Goal: Getting to know how to do it so as to help with debugging if a test happening first causes failure to the following test in the same spec.
+
+
+## Level#9: Learn to debug where a test fails
+Hints: It is no different than inspecting a DOM element in a web browser. In this case, you are inspecting a cypress command on the command log.
+Goal: Getting to know how to debug failed test step is the first step to either fix it or to tell a feedback to production code.
