@@ -154,7 +154,7 @@ Goal: Screenshot is taken when a test step is failing. It is included in the fin
 
 ***
 
-## Level#14: Build your own CI env command
+## Level#14: Build your own CI env command for the whole project
 In package.json file, there is a **scripts** section where you can build your own CI env command.
 
 Tasks to include in this command:
