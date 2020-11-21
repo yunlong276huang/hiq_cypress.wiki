@@ -15,5 +15,6 @@ Below are a few examples to try out
 - Run all specs on chrome header
 - Run all specs on chrome headless
 - Run only one spec on chrome headless
+
 Goal: Get familiar with command line and parameters supported by default by cypress.
 [hint](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)
