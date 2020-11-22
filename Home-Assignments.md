@@ -108,7 +108,7 @@ Goal: Can temporarily skip failing tests while wait for production code fixes fo
 ## Level#9: Learn to debug where test run fails
 **Hints: It is no different than inspecting a DOM element in a web browser. In this case, you are inspecting a cypress command on the command log.**
 
-Goal: Know how to debug failed test step is the starting point to figure whether to fix it or to give a feedback in production code.
+Goal: Know how to debug failed test step is the starting point to figure out whether to fix it or to give a feedback in production code.
 
 ***
 
