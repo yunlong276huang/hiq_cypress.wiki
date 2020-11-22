@@ -112,17 +112,17 @@ Goal: Know how to debug failed test step is the starting point to figure out whe
 
 ***
 
-## Level#10: Create your first custom command
+## Level#10: Create your first custom command in cypress
 For the below pdf file at HiQ webpage, create a test spec to download it to a folder name **cypress/pdf-downloads** under the project root directory.
 [HiQ Årsredovisning 2019](https://www.hiq.se/globalassets/02.-news/se/2020/hiq_ar19_webb.pdf)
 
 **Hints:**
 * **Do you need an extra js package to accomplish it? if so, how to import it?**
-* **In what way can you use this new package? (Create your own command)**
+* **In what way can you use this new package? ([Create custom command](https://docs.cypress.io/api/cypress-api/custom-commands.html))**
 * **Create a new test spec and try out this new custom command for to download a pdf from an URL.**
 
 Goal: 
-* Get familiar with building your own custom command whenever felt necessary.
+* Get familiar with building a custom command whenever felt necessary.
 * Increase code reusability by creating custom commands
 
 ***
@@ -142,7 +142,7 @@ Background: Context info in term of test environment URL, brand, build version, 
 * **[Test structure](https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests.html#Test-Structure)**
 * **[Cypress Events](https://docs.cypress.io/api/events/catalog-of-events.html#Cypress-Events)**
 
-Goal: Context info will be added at the end of a headless test run in the final html test report
+Goal: Context info will be added in the final html test report after a headless test run
 
 ***
 
@@ -151,7 +151,7 @@ Goal: Context info will be added at the end of a headless test run in the final 
 * **It can be seen as a specific context to be added only when test is in state failed.**
 * **[Screenshots](https://docs.cypress.io/guides/guides/test-retries.html#Screenshots)**
 
-Goal: When a test step fails, a screenshot will be added in the final html test report
+Goal: When a test step fails, a screenshot will be added in the final html test report after a headless test run
 
 ***
 
