@@ -25,9 +25,9 @@ Goal: Get familiar with usage of command line passing parameters supported by de
 ***
 
 ## Level#2: Find out why initial loading of landing page is slow
-The initial loading time of landing page took nearly 30s. It is due to multiple reasons. One of the causes is a js detect. Find out what it is.
+The initial loading time of landing page took nearly 24s. Find out what causes this. With finding out the reason, do you have any suggestion to Frontend developer to improve this?
 
-Goal: Can read debugging info from Terminal and find out the call returning server error status code.
+Goal: Can read debugging info and find out which step takes extra long time to finish from Terminal.
 
 ***
 
