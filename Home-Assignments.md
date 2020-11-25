@@ -71,9 +71,10 @@ Code bing referred is as below
 			}
 		}
 ```
-Goal: Find out two inconsistencies on URL links.
 
-**Hints: One is not necessarily assigning the full URL. The other might be due to opening a new tab intentionally.**
+**Hints: One is not necessarily assigning the full URL. The other is rather opening a new tab than a redirect. Is it intentional?**
+
+Goal: Find out two inconsistencies on URL links.
 
 ***
 
