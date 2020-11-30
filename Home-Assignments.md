@@ -80,6 +80,7 @@ Goal: Find out two inconsistencies on URL links.
 
 ## Level#5: Write your first cypress test spec
 Create all the necessary tests you think that fit for testing page https://www.hiq.se/kontakta-oss/
+
 Think about:
 * Where would you get started? 
 * Any test preparation or teardown?
@@ -117,7 +118,7 @@ Goal: Know how to debug failed test step is the starting point to figure out whe
 For the below pdf file at HiQ webpage, create a test spec to download it to a folder name **cypress/pdf-downloads** under the project root directory.
 [HiQ Årsredovisning 2019](https://www.hiq.se/globalassets/02.-news/se/2020/hiq_ar19_webb.pdf)
 
-**Hints:**
+**Think about:**
 * **Do you need an extra js package to accomplish it? if so, how to import it?**
 * **In what way can you use this new package? ([Create custom command](https://docs.cypress.io/api/cypress-api/custom-commands.html))**
 * **Create a new test spec and try out this new custom command for to download a pdf from an URL.**
