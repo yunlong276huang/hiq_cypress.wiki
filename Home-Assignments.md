@@ -44,7 +44,7 @@ Goal: Get familiar with usage of command line passing parameters supported by de
     $ npx cypress run --env configFile=hiqSE --spec 'cypress/integration/general/02_landing.spec.js'
     ```
 
-*Do you know it is also possible to run cypress tests without passing env config file in current template?* 
+*Do you know that it is also possible to run cypress tests without passing any env config file in current template?* 
 
 **The reason behind is the additional script done in /Users/yunlong/Polystar/hiq_cypress/cypress/plugins/index.js**
 ```console
