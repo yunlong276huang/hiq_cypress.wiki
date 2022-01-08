@@ -45,10 +45,11 @@ Goal: Get familiar with usage of command line passing parameters supported by de
     ```
 
 *Do you know it is also possible to run cypress tests without passing env config file in current template?* 
-**The reason is the additional script done in /Users/yunlong/Polystar/hiq_cypress/cypress/plugins/index.js**
-    ```console
-    $ npx cypress run --env configFile=hiqSE
-    ```
+
+**The reason behind is the additional script done in /Users/yunlong/Polystar/hiq_cypress/cypress/plugins/index.js**
+```console
+$ npx cypress run
+```
 
 ***
 
