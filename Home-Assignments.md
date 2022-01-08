@@ -101,7 +101,7 @@ Goal: Find out a potential styling issue which might be a feedback.
 Code bing referred is as below
 ```javascript
 		for (i = 0; i < items; i++) {
-			if (i != 2 && i != 4) {
+			if (i != 0 && i != 3) {
 				cy.get('.footer-list > li:eq(1) > small > ul > li')
 					.eq(i)
 					.find('a')
@@ -115,9 +115,13 @@ Code bing referred is as below
 		}
 ```
 
-**Hints: One is not necessarily assigning the full URL. The other is rather opening a new tab than a redirect. Is it intentional?**
+**Hints: One is with incorrect URL. The other is rather opening a new tab than a redirect. Is it intentional?**
 
 Goal: Find out two inconsistencies on URL links.
+
+***Answers:***
+* #1- <a href="~/link/4250b1e24503426085957e1a4a80ebad.aspx">Info- och IR- kontakt</a> --> the url is incorrect
+* #2- <a href="https://career.hiq.se/" target="_blank" title="Jobba på HiQ">Jobba på HiQ</a> --> this opens up a new tab.
 
 ***
 
