@@ -92,7 +92,7 @@ Goal: Find out a potential styling issue which might be a feedback.
 
 ***Answers:***
 * Footer list item in UI seem on the same level but in HTML document they are not. See below:
-https://ibb.co/2t0BD9Z
+![Highlight](https://ibb.co/2t0BD9Z)
 
 ***
 
