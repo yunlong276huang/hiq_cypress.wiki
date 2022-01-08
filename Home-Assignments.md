@@ -128,7 +128,7 @@ Goal: Find out two inconsistencies on URL links.
 * #2- 
 ```html
 <a href="https://career.hiq.se/" target="_blank" title="Jobba på HiQ">Jobba på HiQ</a> 
-```ruby
+```
 --> This opens up a new tab.
 
 ***
