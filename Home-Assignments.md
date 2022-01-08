@@ -60,7 +60,7 @@ The initial loading time of landing page took nearly 24s. Find out what causes t
 Goal: Can read debugging info and find out which step takes extra long time to finish from Terminal.
 
 ***Answers:***
-* Alternative #1
+The background image (GET https://www.hiq.se/globalassets/00.-start/index-header.png)
 
 
 ***
