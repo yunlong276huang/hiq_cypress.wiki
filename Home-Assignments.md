@@ -22,6 +22,28 @@ Goal: Get familiar with usage of command line passing parameters supported by de
 
 **[How to run commands](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)**
 
+* Run tests on CLI: 
+    * Run all tests on Electron browser Headless
+    ```console
+    $ npx cypress run
+    ```
+    * Run all tests on Chrome browser Header
+    ```console
+    $ npx cypress run -b chrome
+    ```
+    * Run all tests on Chrome browser Headless
+    ```console
+    $ npx cypress run -b chrome --headless
+    ```
+    * Run tests per env or brand
+    ```console
+    $ npx cypress run --env configFile=hiqSE
+    ```
+    * Run tests per spec
+    ```console
+    $ npx cypress run --env configFile=hiqSE --spec 'cypress/integration/general/02_landing.spec.js'
+    ```
+
 ***
 
 ## Level#2: Find out why initial loading of landing page is slow
