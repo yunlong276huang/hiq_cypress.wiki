@@ -121,12 +121,12 @@ Goal: Find out two inconsistencies on URL links.
 
 ***Answers:***
 * #1- 
-'''html
+'''markdown
 <a href="~/link/4250b1e24503426085957e1a4a80ebad.aspx">Info- och IR- kontakt</a>
 '''
 --> the url is incorrect
 * #2- 
-'''html
+'''markdown
 <a href="https://career.hiq.se/" target="_blank" title="Jobba på HiQ">Jobba på HiQ</a> 
 '''
 --> this opens up a new tab.
