@@ -93,6 +93,7 @@ Goal: Find out a potential styling issue which might be a feedback.
 ***Answers:***
 * Footer list item in UI seem on the same level but in HTML document they are not. See below:
 ![Highlight](https://www.linkpicture.com/q/Screenshot-2022-01-08-at-11.21.31.png)
+* Therefore it is inconsistent. Do we have a good reason why it should not be consistent?
 
 ***
 
