@@ -22,6 +22,7 @@ Goal: Get familiar with usage of command line passing parameters supported by de
 
 **[How to run commands](https://docs.cypress.io/guides/guides/command-line.html#How-to-run-commands)**
 
+***Answers***
 * Run tests on CLI: 
     * Run all tests on Electron browser Headless
     ```console
