@@ -60,8 +60,12 @@ The initial loading time of landing page took nearly 24s. Find out what causes t
 Goal: Can read debugging info and find out which step takes extra long time to finish from Terminal.
 
 ***Answers:***
-The background image (GET https://www.hiq.se/globalassets/00.-start/index-header.png)
-
+* The background image (GET https://www.hiq.se/globalassets/00.-start/index-header.png)
+* Ways to figure this out
+  * Alternative #1: Open up Chrome Devtools in a incognito mode tab then visit page, check network tab for to inspect what is taking time
+  * Alternative #2: Run a test spec in cypress test runner and read debugging info from teminal
+* Feedback to Frontend Team: Is it necessary to load such a big size image on landing page? 
+* Besides, it seems there is some improvements done such that it takes now 6s to download this image. Now the size is 2.1MB, can recall it was something around 20 ish MB before
 
 ***
 
