@@ -90,6 +90,10 @@ Code being referred is as below.
 ```
 Goal: Find out a potential styling issue which might be a feedback.
 
+***Answers:***
+* Footer list item in UI seem on the same level but in HTML document they are not. See below:
+https://ibb.co/2t0BD9Z
+
 ***
 
 ## Level#4: Why is there a special code handling on footer social media links?
