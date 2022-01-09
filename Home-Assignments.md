@@ -156,7 +156,7 @@ Goal: Get familiar with this killer feature. It will save your time on test case
 
 Answers:
 * Assuming that we opened up Cypress Runner for hiqSE already, first run spec 'cypress/integration/general/01_cookie.spec.js' only.
-* Then change the file then press save file keyboard inputs(cmd + S for MAC or Linux user). It immediately triggers a re-run of test spec based on the new changes.
+* Then do some changes to the file and press save file keyboard inputs(cmd + S for MAC or Linux user). It immediately triggers a re-run of test spec based on the new changes.
 * This means you can immediately verify test spec script changes.
 * Note: if any changes done on relevant config file, this feature won't take effect at all since the config file is loaded at the beginning once.
 
