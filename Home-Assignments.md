@@ -300,6 +300,8 @@ Cypress.on('test:after:run', test => {
 ```
 * In file 'cypress/support/commands.js', add a new custom command as below.
 ```javascript
+const addContext = require('mochawesome/addContext');
+
 Cypress.Commands.add('addTestContext', (title, value) => {
 	cy.once('test:after:run', test => addContext({ test }, { title, value }))
 })
