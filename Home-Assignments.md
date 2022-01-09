@@ -154,7 +154,7 @@ Goal: Write a test spec that is similar to landing page.
 
 Goal: Get familiar with this killer feature. It will save your time on test case development!
 
-Answers:
+***Answers:***
 * Assuming that we opened up Cypress Runner for hiqSE already, first run spec 'cypress/integration/general/01_cookie.spec.js' only.
 * Then do some changes to the file and press save file keyboard inputs(cmd + S for MAC or Linux user). It immediately triggers a re-run of test spec based on the new changes.
 * This means you can immediately verify test spec script changes.
@@ -165,10 +165,36 @@ Answers:
 ## Level#7: Learn to only run one or a few tests in one spec
 Goal: Can focus on fixing failing test(s) in one spec.
 
+***Answers:***
+* Add only after it which is the entry of an independent test in one test spec as below
+```javascript
+	it.only('Verify lanuage page close button', function () {
+		cy.get('button#trigger-langoverlay').scrollIntoView({ force: true }).click()
+		cy.get('button#trigger-langoverlay > .fa').click()
+		cy.get('.overlaylang').should('not.visible')
+	})
+```
+* Then hit save key to trigger real time reloading feature. The spec to run will only run this single test case if it is the only one with "only" mark
+* What happens if there are two tests with "only" mark in one test spec? Well, they both will be run. 
+* In real world scenario, for debugging purpose, we probably will add one "only" at a time.
+
 ***
 
 ## Level#8: Learn to skip one or a few tests in one spec
 Goal: Can temporarily skip failing tests while wait for production code fixes for example.
+
+***Answers:***
+* Add skip after it which is the entry of an independent test in one test spec as below
+```javascript
+	it.skip('Verify lanuage page close button', function () {
+		cy.get('button#trigger-langoverlay').scrollIntoView({ force: true }).click()
+		cy.get('button#trigger-langoverlay > .fa').click()
+		cy.get('.overlaylang').should('not.visible')
+	})
+```
+* Then hit save key to trigger real time reloading feature. The spec to run will skip running this single test case
+* It is OK to add multiple "skip" marks in one test spec
+* One use case for adding "skip" mark is to disable one or a few test run when they are not ready yet
 
 ***
 
