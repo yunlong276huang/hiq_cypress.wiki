@@ -383,7 +383,6 @@ Goal: Get familiar with wrapping commands into a simple one for to prepare the C
 ***Answers:***
 * Populate scripts block in file 'package.json'
 ```json
-  "main": "index.js",
   "scripts": {
     "pretest": "rm -rf cypress/reports/*",
     "test:hiqSE": "npx cypress run --env configFile=hiqSE -b chrome",
