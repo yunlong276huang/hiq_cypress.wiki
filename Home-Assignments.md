@@ -395,7 +395,7 @@ Goal: Get familiar with wrapping commands into a simple one for to prepare the C
     "cypress:hiqcareerSE": "npm run pretest; npm run test:hiqcareerSE; npm run posttest"
   },
 ```
-* Run test with custom command
+* Run tests with a custom command
     * For env hiqSE
     ```console
     $ npm run cypress:hiqSE
