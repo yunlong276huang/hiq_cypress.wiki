@@ -144,8 +144,8 @@ Think about:
 Goal: Write a test spec that is similar to landing page.
 
 ***Answers:***
-* Check: cypress/integration/general/03_contact_us.spec.js
-* Note corresponding content config updates are in config/hiqSE.json 
+* Check 'cypress/integration/general/03_contact_us.spec.js'
+* Note corresponding content config updates are in 'config/hiqSE.json' 
 
 ***
 
@@ -153,6 +153,12 @@ Goal: Write a test spec that is similar to landing page.
 **Hints: When developing level#5 spec, there is a possibility that some tests are failing to due to, for example, element not found or something similar. Once you make a fixed and want to test out the fix, simply saving the script would trigger test run in open mode once again if the same spec was running before and is still open up.**
 
 Goal: Get familiar with this killer feature. It will save your time on test case development!
+
+Answers:
+* Assuming that we opened up Cypress Runner for hiqSE already, first run spec 'cypress/integration/general/01_cookie.spec.js' only.
+* Then change the file then press save file keyboard inputs(cmd + S for MAC or Linux user). It immediately triggers a re-run of test spec based on the new changes.
+* This means you can immediately verify test spec script changes.
+* Note: if any changes done on relevant config file, this feature won't take effect at all since the config file is loaded at the beginning once.
 
 ***
 
