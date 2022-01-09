@@ -143,6 +143,10 @@ Think about:
 
 Goal: Write a test spec that is similar to landing page.
 
+***Answers:***
+* Check: cypress/integration/general/03_contact_us.spec.js
+* Note corresponding content config updates are in config/hiqSE.json 
+
 ***
 
 ## Level#6: Try real time reload feature in cypress
