@@ -345,7 +345,6 @@ Cypress.on('test:after:run', (test, runnable) => {
 			{ test },
 			{
 				title: 'Screenshot after failure',
-				//value: `${Cypress.config('screenshotsFolder')}/${Cypress.spec.name}/${runnable.parent.title} -- ${test.title} (failed).png`
 				value: `./screenshots/${Cypress.spec.name}/${runnable.parent.title} -- ${test.title} (failed).png`
 			}
 		)
@@ -360,7 +359,6 @@ Cypress.on('test:after:run', (test, runnable) => {
 		{ test },
 		{
 			title: 'Video',
-			//value: `${Cypress.config('videosFolder')}/${Cypress.spec.name}.mp4`
 			value: `./videos/${Cypress.spec.name}.mp4`
 		}
 	)
