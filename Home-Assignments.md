@@ -223,6 +223,10 @@ Goal:
 * Get familiar with building a custom command whenever felt necessary.
 * Increase code reusability by creating custom commands
 
+***Answers:***
+* New dependency["cypress-downloadfile": "^1.2.1"] in 'package.json'
+
+
 ***
 
 ## Level#11: Configure test retries
