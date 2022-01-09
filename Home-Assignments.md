@@ -203,6 +203,11 @@ Goal: Can temporarily skip failing tests while wait for production code fixes fo
 
 Goal: Know how to debug failed test step is the starting point to figure out whether to fix it or to give a feedback in production code.
 
+***Answers:***
+* Assume in Cypress Test Runner, after starting a test run, we encounter a failed test step. 
+* First off read the RED text both on the step and the bottom debugging info
+* If ever, we need to dig deeper, inspect the failed step and check details in console tab.
+
 ***
 
 ## Level#10: Create your first custom command in cypress
