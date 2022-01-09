@@ -379,3 +379,28 @@ In this level, we want to build one command to accomplish tasks below:
 * Generate a html report in a folder under the project root directory
 
 Goal: Get familiar with wrapping commands into a simple one for to prepare the CI env tasks. 
+
+***Answers:***
+* Populate scripts block in file 'package.json'
+```json
+  "main": "index.js",
+  "scripts": {
+    "pretest": "rm -rf cypress/reports/*",
+    "test:hiqSE": "npx cypress run --env configFile=hiqSE -b chrome",
+    "test:hiqcareerSE": "npx cypress run --env configFile=hiqcareerSE -b chrome",
+    "combine-reports": "npx mochawesome-merge cypress/reports/*.json -o cypress/reports/report.json",
+    "generate-report": "marge cypress/reports/report.json -f report -o cypress/reports/",
+    "posttest": "npm run combine-reports && npm run generate-report",
+    "cypress:hiqSE": "npm run pretest; npm run test:hiqSE; npm run posttest",
+    "cypress:hiqcareerSE": "npm run pretest; npm run test:hiqcareerSE; npm run posttest"
+  },
+```
+* Run test with custom command
+    * For env hiqSE
+    ```console
+    $ npm run cypress:hiqSE
+    ```
+    * For env hiqcareerSE
+    ```console
+    $ npm run cypress:hiqcareerSE
+    ```
