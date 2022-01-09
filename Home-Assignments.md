@@ -282,7 +282,7 @@ Background: Context info in term of test environment URL, brand, build version, 
 Goal: Context info will be added in the final html test report after a headless test run
 
 ***Answers:***
-* In file 'cypress/support/index.js', add below
+* In file 'cypress/support/index.js', add below block.
 ```javascript
 const addContext = require('mochawesome/addContext');
 
@@ -298,13 +298,13 @@ Cypress.on('test:after:run', test => {
 	)
 })
 ```
-* In file '', add a new custom command as below.
+* In file 'cypress/support/commands.js', add a new custom command as below.
 ```javascript
 Cypress.Commands.add('addTestContext', (title, value) => {
 	cy.once('test:after:run', test => addContext({ test }, { title, value }))
 })
 ```
-* Use the new customer command in a dedicate test spec to detail test steps. See an example below
+* Use the new customer command in a dedicate test spec to detail test steps. See below example in file 'cypress/integration/general/01_cookie.spec.js'.
 ```javascript
         it('Verify cookie banner', function () {
             cy.addTestContext(
