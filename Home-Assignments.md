@@ -238,6 +238,38 @@ Goal:
 
 Goal: Learn where you can specify test retries for to run test again when it fails.
 
+***Answers:***
+* We can config test retries in cypress global config file 'cypress.json'. See below
+```json
+{
+  "projectId": "dummy",
+  "chromeWebSecurity": false,
+  "defaultCommandTimeout":15000,
+  "pageLoadTimeout": 30000,
+  "viewportWidth":1600,
+  "viewportHeight":900,
+  "requestTimeout":10000,
+  "responseTimeout": 30000,
+  "trashAssetsBeforeRuns": true,
+  "waitForAnimations": true,
+  "retries": 1,
+  "reporter": "cypress-multi-reporters",
+  "screenshotsFolder": "cypress/reports/screenshots",
+  "videosFolder": "cypress/reports/videos",
+  "reporterOptions": {
+    "reporterEnabled": "mochawesome",
+    "mochawesomeReporterOptions": {
+      "reportDir": "cypress/reports",
+      "quite": true,
+      "inline":true,
+      "overwrite": false,
+      "html": false,
+      "json": true
+    }
+  }
+}
+```
+
 ***
 
 ## Level#12: Add test context at the end of a test case
