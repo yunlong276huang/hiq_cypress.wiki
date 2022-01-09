@@ -224,7 +224,10 @@ Goal:
 * Increase code reusability by creating custom commands
 
 ***Answers:***
-* New dependency["cypress-downloadfile": "^1.2.1"] in 'package.json'
+* Add the new dependency("cypress-downloadfile": "^1.2.1") in 'package.json'
+* Register relevant scripts of enabling using the custom command in 'cypress/plugins/index.js' and 'cypress/support/commands.js'
+* Use the custom command in a test spec, for example: 'cypress/integration/general/04_download_report.spec.js'
+* Followed by PPT slides to tell why and how we could build a new custom command
 
 
 ***
